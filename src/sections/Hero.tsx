@@ -22,7 +22,29 @@ export function Hero() {
               {profile.headline}
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-3">
+            <a
+              href={`mailto:${profile.email}?subject=${encodeURIComponent("Pasantía")}`}
+              className="
+                mt-8 inline-flex items-center gap-2
+                rounded-full
+                border border-emerald-200
+                bg-emerald-50
+                px-4 py-1.5
+                text-sm font-medium
+                text-emerald-700
+                transition-colors
+                duration-200
+                hover:bg-emerald-100
+              "
+            >
+              <span className="relative flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+              </span>
+              {profile.availability}
+            </a>
+
+            <div className="mt-4 flex flex-wrap gap-3">
               <a
                 href={`mailto:${profile.email}`}
                 className="
@@ -40,6 +62,26 @@ export function Hero() {
                 "
               >
                 Contactarme
+              </a>
+
+              <a
+                href={profile.cvUrl}
+                download
+                className="
+                  rounded-xl
+                  border border-neutral-900
+                  bg-white
+                  px-5 py-3
+                  text-sm font-medium
+                  text-neutral-900
+                  transition-all
+                  duration-200
+                  hover:bg-neutral-50
+                  hover:-translate-y-0.5
+                  hover:shadow-sm
+                "
+              >
+                Descargar CV
               </a>
 
               <a

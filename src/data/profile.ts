@@ -8,6 +8,8 @@ export const profile = {
     "Estudio la Licenciatura en Gestión de Tecnología de la Información en UADE (en 2027 curso 4to año). Me interesa que las cosas funcionen solas: conectar sistemas, sacar tareas repetitivas de encima y que los datos lleguen a donde tienen que llegar. Co-creé Ecko, una ticketera online con cobro por Mercado Pago, entradas con QR y conciliación automática de pagos, que ya se usó en eventos reales. Hoy me estoy especializando en automatización con n8n e IA. Busco una pasantía part-time en automatización de procesos, sistemas o desarrollo, y también tomo proyectos freelance.",
 
   email: "furfaroignacio@gmail.com",
+  cvUrl: "/cv/Ignacio-Furfaro-CV.pdf",
+  availability: "Disponible para pasantía part-time",
   links: {
     linkedin: "https://www.linkedin.com/in/ignaciomariafurfaro/",
     github: "https://github.com/Furfaroignacio",

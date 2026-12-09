@@ -60,6 +60,6 @@ export const projects = [
       "Sitio y blog para un escritor, con panel para publicar posts (borrador/publicado), autenticación, permisos con RLS y subida de imágenes.",
     tags: ["React", "TypeScript", "Tailwind", "Supabase", "Postgres", "RLS"],
     href: "https://autor-portfolio.vercel.app/",
-    image: "/images/projects/guido-escritor.png",
+    image: "/images/projects/guido-escritor.webp",
   },
 ];

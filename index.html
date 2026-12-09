@@ -2,11 +2,25 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-     <link rel="icon" type="image/svg+xml" href="/port.png" /> 
+    <link rel="icon" type="image/png" href="/port.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ignacio Maria Furfaro | Automatización de procesos e Integraciones</title>
 <meta name="description" content="Estudiante de Gestión de TI (UADE). Automatización de procesos con n8n, integraciones con APIs y webhooks. Co-creador de Ecko." />
 
+    <!-- Aplica el tema antes de que cargue React para evitar el destello blanco -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          var dark = t === "dark" || (t !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+          if (dark) document.documentElement.classList.add("dark");
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      html { background: #ffffff; color-scheme: light; }
+      html.dark { background: #0a0a0a; color-scheme: dark; }
+    </style>
   </head>
   <body>
     <div id="root"></div>

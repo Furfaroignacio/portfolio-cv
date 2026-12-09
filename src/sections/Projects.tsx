@@ -36,7 +36,9 @@ export function Projects() {
               {p.image && (
                 <div className="mb-4 overflow-hidden rounded-xl border border-neutral-200 dark:border-white/10">
                   <img
-                    src={p.image}
+                    src={`${p.image}-640.webp`}
+                    srcSet={`${p.image}-640.webp 640w, ${p.image}-1280.webp 1280w`}
+                    sizes="(min-width: 640px) calc(50vw - 4rem), calc(100vw - 5rem)"
                     alt={`Preview del proyecto ${p.title}`}
                     className="
                       h-40 w-full
@@ -45,6 +47,7 @@ export function Projects() {
                       group-hover:scale-[1.03]
                     "
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
               )}

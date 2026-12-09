@@ -40,7 +40,10 @@ vercel.json             # rewrites (/privacidad y SPA)
 
 - Perfil, skills y proyectos: `src/data/profile.ts`.
 - Servicios: `src/sections/Services.tsx`.
-- Imágenes de proyectos: van en `public/images/projects/`. Conviene exportarlas a ~1280 px de ancho en WebP o JPG para que la página cargue rápido.
+- Imágenes de proyectos: van en `public/images/projects/` en dos tamaños WebP, `nombre-640.webp` y `nombre-1280.webp` (640 y 1280 px de ancho). En `profile.ts` el campo `image` lleva la ruta sin sufijo (`/images/projects/nombre`) y el navegador elige el tamaño que le conviene.
+- Foto de perfil: `public/images/fotocarnet-320.webp` y `fotocarnet-640.webp` (cuadradas). Si la cambiás, actualizá también el `preload` de `index.html`.
+- Imagen de preview para links (`public/og-image.png`, 1200x630): es una captura del hero. Regenerala si cambia el hero.
+- `public/robots.txt` y `public/sitemap.xml` apuntan a la URL de Vercel: actualizalos si cambia el dominio, igual que las etiquetas de `index.html`.
 
 ## Deploy
 

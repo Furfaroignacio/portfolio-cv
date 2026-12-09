@@ -44,7 +44,7 @@ export const projects = [
       "Plataforma de venta de entradas en producción, desarrollada junto a un socio. Cobro con Mercado Pago en modo split, circuito automático webhook → entradas con QR → mail, conciliación de pagos cada 15 minutos, panel para organizadores y app de puerta. Piloto: ~120 entradas vendidas y validadas en After Six.",
     tags: ["Node.js", "TypeScript", "Express", "Prisma", "Mercado Pago", "Webhooks", "Docker"],
     href: "https://www.eckotickets.com.ar/",
-    image: "/images/projects/ecko.jpg",
+    image: "/images/projects/ecko",
   },
   {
     title: "Buscador de pasantías automatizado (n8n + IA)",
@@ -52,7 +52,7 @@ export const projects = [
       "Workflow diario que lee alertas de empleo de Gmail, usa un LLM (Gemini) para extraer y puntuar cada oferta según mi perfil, las guarda en Google Sheets sin duplicados y me envía un resumen solo con las que valen la pena.",
     tags: ["n8n", "Gemini", "Gmail API", "Google Sheets", "JavaScript"],
     href: "https://github.com/Furfaroignacio/n8n-buscador-pasantias",
-    image: "/images/projects/buscador-n8n.jpg",
+    image: "/images/projects/buscador-n8n",
   },
   {
     title: "Autor Portfolio + Blog CMS",
@@ -60,6 +60,6 @@ export const projects = [
       "Sitio y blog para un escritor, con panel para publicar posts (borrador/publicado), autenticación, permisos con RLS y subida de imágenes.",
     tags: ["React", "TypeScript", "Tailwind", "Supabase", "Postgres", "RLS"],
     href: "https://autor-portfolio.vercel.app/",
-    image: "/images/projects/guido-escritor.webp",
+    image: "/images/projects/guido-escritor",
   },
 ];

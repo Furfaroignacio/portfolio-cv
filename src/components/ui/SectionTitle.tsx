@@ -11,7 +11,7 @@ export function SectionTitle({
         {title}
       </h2>
       {subtitle ? (
-        <p className="mt-2 text-neutral-600 max-w-2xl">{subtitle}</p>
+        <p className="mt-2 max-w-2xl text-neutral-600 dark:text-neutral-400">{subtitle}</p>
       ) : null}
     </div>
   );

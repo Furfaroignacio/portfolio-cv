@@ -5,7 +5,7 @@ export function Hero() {
   return (
     <section className="py-12 sm:py-16">
       <Container>
-        <div className="grid items-center gap-10 lg:grid-cols-2">
+        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_auto]">
           
           {/* ===== Columna izquierda: texto ===== */}
           <div>
@@ -35,6 +35,10 @@ export function Hero() {
                 transition-colors
                 duration-200
                 hover:bg-emerald-100
+                dark:border-emerald-500/30
+                dark:bg-emerald-500/10
+                dark:text-emerald-300
+                dark:hover:bg-emerald-500/20
               "
             >
               <span className="relative flex h-2 w-2">
@@ -82,6 +86,10 @@ export function Hero() {
                   hover:bg-neutral-50
                   hover:-translate-y-0.5
                   hover:shadow-sm
+                  dark:border-white
+                  dark:bg-transparent
+                  dark:text-white
+                  dark:hover:bg-white/10
                 "
               >
                 Descargar CV
@@ -106,6 +114,11 @@ export function Hero() {
                   hover:bg-neutral-50
                   hover:-translate-y-0.5
                   hover:shadow-sm
+                  dark:border-white/15
+                  dark:bg-transparent
+                  dark:text-neutral-200
+                  dark:hover:border-white/30
+                  dark:hover:bg-white/5
                 "
               >
                 CV (EN)
@@ -128,6 +141,11 @@ export function Hero() {
                   hover:bg-neutral-50
                   hover:-translate-y-0.5
                   hover:shadow-sm
+                  dark:border-white/15
+                  dark:bg-transparent
+                  dark:text-neutral-200
+                  dark:hover:border-white/30
+                  dark:hover:bg-white/5
                 "
               >
                 GitHub
@@ -150,6 +168,11 @@ export function Hero() {
                   hover:bg-neutral-50
                   hover:-translate-y-0.5
                   hover:shadow-sm
+                  dark:border-white/15
+                  dark:bg-transparent
+                  dark:text-neutral-200
+                  dark:hover:border-white/30
+                  dark:hover:bg-white/5
                 "
               >
                 LinkedIn

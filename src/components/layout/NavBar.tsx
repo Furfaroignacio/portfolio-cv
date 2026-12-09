@@ -136,6 +136,7 @@ export function Navbar() {
             {/* CTA siempre visible */}
             <a
               className="
+                hidden sm:inline-block
                 rounded-xl
                 bg-neutral-900
                 px-4 py-2

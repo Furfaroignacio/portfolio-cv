@@ -17,9 +17,9 @@ export default function App() {
         <main className="w-full">
           <Hero />
           <About />
+          <Projects />
           <Services />
           <Skills />
-          <Projects />
           <Contact />
         </main>
         <Footer />

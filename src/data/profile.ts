@@ -1,31 +1,62 @@
 export const profile = {
   name: "Ignacio Maria Furfaro",
-  role: "Frontend / Full-Stack Web Developer",
-  location: "Argentina",
+  role: "Automatización de procesos e Integraciones",
+  location: "Buenos Aires, Argentina",
   headline:
-    "Desarrollo aplicaciones web modernas con React, TypeScript y Supabase. Experiencia en auth, dashboards, CMS y despliegue en producción.",
-about:
-"Soy desarrollador web enfocado en frontend. Me especializo en crear sitios claros, rápidos y fáciles de usar, pensados para mostrar servicios y generar contacto real con clientes. Trabajo principalmente con React, TypeScript y Tailwind. Me siento cómodo integrando APIs, manejando autenticación, estados complejos y flujos de datos reales.",
+    "Estudiante de Gestión de TI en UADE. Automatizo procesos e integro sistemas con n8n, APIs y webhooks. Co-creador de Ecko, una ticketera online en producción.",
+  about:
+    "Estudio la Licenciatura en Gestión de Tecnología de la Información en UADE (en 2027 curso 4to año). Me interesa que las cosas funcionen solas: conectar sistemas, sacar tareas repetitivas de encima y que los datos lleguen a donde tienen que llegar. Co-creé Ecko, una ticketera online con cobro por Mercado Pago, entradas con QR y conciliación automática de pagos, que ya se usó en eventos reales. Hoy me estoy especializando en automatización con n8n e IA. Busco una pasantía part-time en automatización de procesos, sistemas o desarrollo, y también tomo proyectos freelance.",
 
   email: "furfaroignacio@gmail.com",
   links: {
     linkedin: "https://www.linkedin.com/in/ignaciomariafurfaro/",
     github: "https://github.com/Furfaroignacio",
   },
-  skills: ["React", "TypeScript", "Tailwind", "Node", "Testing", "Postgres", "RLS", "Auth", "Storage", "Git"],
+  skills: [
+    "n8n",
+    "Automatización de procesos",
+    "APIs REST",
+    "Webhooks",
+    "IA / LLMs",
+    "Node.js",
+    "TypeScript",
+    "JavaScript",
+    "Express",
+    "SQL",
+    "Prisma",
+    "Mercado Pago API",
+    "Google Workspace APIs",
+    "React",
+    "Tailwind",
+    "Docker",
+    "Git",
+    "Testing",
+  ],
 };
+
 export const projects = [
-  
- 
   {
-  title: "Autor Portfolio + Blog CMS (Full Stack)",
-  description: "Aplicación full stack construida con React + TypeScript y Supabase. Incluye CRUD de posts, sistema de publicación (draft/published), auth, permisos con RLS y upload de imágenes.",
-  tags: ["React", "TypeScript", "Tailwind", "Node", "Testing", "Postgres", "RLS", "Auth", "Storage"],
-  demoUrl: "https://autor-portfolio.vercel.app/",
-  repoUrl: "https://github.com/Furfaroignacio/autor-portfolio",
-  href: "https://autor-portfolio.vercel.app/",
+    title: "Ecko — Ticketera online",
+    description:
+      "Plataforma de venta de entradas en producción, desarrollada junto a un socio. Cobro con Mercado Pago en modo split, circuito automático webhook → entradas con QR → mail, conciliación de pagos cada 15 minutos, panel para organizadores y app de puerta. Piloto: ~120 entradas vendidas y validadas en After Six.",
+    tags: ["Node.js", "TypeScript", "Express", "Prisma", "Mercado Pago", "Webhooks", "Docker"],
+    href: "https://www.eckotickets.com.ar/",
+    image: "/images/projects/ecko.jpg",
+  },
+  {
+    title: "Buscador de pasantías automatizado (n8n + IA)",
+    description:
+      "Workflow diario que lee alertas de empleo de Gmail, usa un LLM (Gemini) para extraer y puntuar cada oferta según mi perfil, las guarda en Google Sheets sin duplicados y me envía un resumen solo con las que valen la pena.",
+    tags: ["n8n", "Gemini", "Gmail API", "Google Sheets", "JavaScript"],
+    href: "https://github.com/Furfaroignacio/n8n-buscador-pasantias",
+    image: "/images/projects/buscador-n8n.jpg",
+  },
+  {
+    title: "Autor Portfolio + Blog CMS",
+    description:
+      "Sitio y blog para un escritor, con panel para publicar posts (borrador/publicado), autenticación, permisos con RLS y subida de imágenes.",
+    tags: ["React", "TypeScript", "Tailwind", "Supabase", "Postgres", "RLS"],
+    href: "https://autor-portfolio.vercel.app/",
     image: "/images/projects/guido-escritor.png",
-
-}
-
+  },
 ];

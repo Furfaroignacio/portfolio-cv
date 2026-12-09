@@ -8,7 +8,7 @@ export function Projects() {
       <Container>
         <SectionTitle
           title="Proyectos"
-          subtitle="Los proyectos en los que he trabajado recientemente."
+          subtitle="Proyectos reales, en producción o en uso diario."
         />
 
         <div className="grid gap-6 sm:grid-cols-2">

@@ -21,7 +21,7 @@ export function Contact() {
           dark:border-white/10
         ">
           <p className="text-neutral-700 dark:text-neutral-300">
-            ¿Querés que armemos algo juntos? Escribime a:
+            ¿Tenés una pasantía, un proceso para automatizar o un proyecto en mente? Escribime a:
           </p>
 
           <a

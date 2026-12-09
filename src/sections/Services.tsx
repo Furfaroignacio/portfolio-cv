@@ -3,20 +3,20 @@ import { SectionTitle } from "../components/ui/SectionTitle";
 
 const services = [
   {
+    title: "Automatizaciones con n8n",
+    desc: "Flujos que hacen solas las tareas repetitivas: cargar datos en planillas, mandar avisos y reportes, procesar mails o formularios. También con IA para leer, clasificar o resumir información.",
+  },
+  {
+    title: "Integraciones entre sistemas",
+    desc: "Conecto tus herramientas para que compartan datos: APIs y webhooks, Mercado Pago, Google Sheets, Gmail y formularios.",
+  },
+  {
+    title: "Reportes y avisos automáticos",
+    desc: "Resúmenes diarios o semanales de ventas, pedidos o métricas que llegan por mail, sin tener que armarlos a mano.",
+  },
+  {
     title: "Landing pages",
-    desc: "Páginas de una sola sección enfocadas en conversión, ideales para promocionar servicios, productos o campañas y generar contactos reales.",
-  },
-  {
-    title: "Portfolio / CV online",
-    desc: "Sitio personal profesional para mostrar experiencia, proyectos y habilidades, pensado para destacar tu perfil y atraer oportunidades.",
-  },
-  {
-    title: "Web institucional",
-    desc: "Sitio claro y ordenado para negocios, con secciones informativas, galería, preguntas frecuentes y contacto.",
-  },
-  {
-    title: "Mantenimiento y mejoras",
-    desc: "Actualizaciones, optimización de performance, ajustes visuales, SEO básico y resolución de problemas.",
+    desc: "Páginas rápidas y claras para presentar un servicio o evento, conectadas a tus formularios y herramientas.",
   },
 ];
 

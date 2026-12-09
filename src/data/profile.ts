@@ -9,6 +9,7 @@ export const profile = {
 
   email: "furfaroignacio@gmail.com",
   cvUrl: "/cv/Ignacio-Furfaro-CV.pdf",
+  cvUrlEn: "/cv/Ignacio-Furfaro-CV-EN.pdf",
   availability: "Disponible para pasantía part-time",
   links: {
     linkedin: "https://www.linkedin.com/in/ignaciomariafurfaro/",

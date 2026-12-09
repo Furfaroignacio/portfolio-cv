@@ -85,6 +85,30 @@ export function Hero() {
               </a>
 
               <a
+                href={profile.cvUrlEn}
+                download
+                lang="en"
+                title="Download CV (English)"
+                aria-label="Download CV in English"
+                className="
+                  rounded-xl
+                  border border-neutral-300
+                  bg-white
+                  px-4 py-3
+                  text-sm font-medium
+                  text-neutral-700
+                  transition-all
+                  duration-200
+                  hover:border-neutral-400
+                  hover:bg-neutral-50
+                  hover:-translate-y-0.5
+                  hover:shadow-sm
+                "
+              >
+                CV (EN)
+              </a>
+
+              <a
                 href={profile.links.github}
                 target="_blank"
                 rel="noreferrer"

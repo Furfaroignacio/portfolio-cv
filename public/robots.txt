@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /privacidad
+
+Sitemap: https://portfolio-cv-omega-one.vercel.app/sitemap.xml

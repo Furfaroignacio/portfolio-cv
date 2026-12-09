@@ -15,7 +15,7 @@ export function About() {
       <Container>
         <SectionTitle title="Sobre mí" />
 
-        <p className="max-w-3xl leading-relaxed text-neutral-700 dark:bg-neutral-950">
+        <p className="max-w-3xl leading-relaxed text-neutral-700 dark:text-neutral-300">
           {profile.about}
         </p>
       </Container>

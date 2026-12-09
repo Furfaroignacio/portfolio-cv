@@ -9,16 +9,16 @@ export function Hero() {
           
           {/* ===== Columna izquierda: texto ===== */}
           <div>
-            <p className="text-sm text-neutral-500">{profile.location}</p>
+            <p className="text-sm text-neutral-500 dark:text-neutral-400">{profile.location}</p>
 
             <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">
               {profile.name}
-              <span className="block mt-3 text-2xl text-neutral-500 sm:text-3xl">
+              <span className="block mt-3 text-2xl text-neutral-500 sm:text-3xl dark:text-neutral-400">
                 {profile.role}
               </span>
             </h1>
 
-            <p className="mt-6 max-w-2xl text-lg text-neutral-600">
+            <p className="mt-6 max-w-2xl text-lg text-neutral-600 dark:text-neutral-300">
               {profile.headline}
             </p>
 
@@ -59,6 +59,9 @@ export function Hero() {
                   hover:-translate-y-0.5
                   hover:shadow-md
                   hover:bg-neutral-800
+                  dark:bg-white
+                  dark:text-neutral-900
+                  dark:hover:bg-neutral-200
                 "
               >
                 Contactarme
@@ -157,7 +160,11 @@ export function Hero() {
           {/* ===== Columna derecha: imagen ===== */}
           <div className="flex justify-center lg:justify-end">
             <img
-              src="/images/fotocarnet.jpeg"
+              src="/images/fotocarnet-640.webp"
+              srcSet="/images/fotocarnet-320.webp 320w, /images/fotocarnet-640.webp 640w"
+              sizes="(min-width: 640px) 288px, 256px"
+              width={640}
+              height={640}
               alt={`Foto de ${profile.name}`}
               className="
                 w-64 h-64
@@ -166,8 +173,9 @@ export function Hero() {
                 object-cover
                 border border-neutral-200
                 shadow-sm
+                dark:border-white/10
               "
-              loading="lazy"
+              fetchPriority="high"
             />
           </div>
 

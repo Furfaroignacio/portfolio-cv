@@ -10,7 +10,7 @@ export const profile = {
   email: "furfaroignacio@gmail.com",
   cvUrl: "/cv/Ignacio-Furfaro-CV.pdf",
   cvUrlEn: "/cv/Ignacio-Furfaro-CV-EN.pdf",
-  availability: "Disponible para pasantía part-time",
+  availability: "Disponible para trabajar",
   links: {
     linkedin: "https://www.linkedin.com/in/ignaciomariafurfaro/",
     github: "https://github.com/Furfaroignacio",
@@ -53,13 +53,5 @@ export const projects = [
     tags: ["n8n", "Gemini", "Gmail API", "Google Sheets", "JavaScript"],
     href: "https://github.com/Furfaroignacio/n8n-buscador-pasantias",
     image: "/images/projects/buscador-n8n",
-  },
-  {
-    title: "Autor Portfolio + Blog CMS",
-    description:
-      "Sitio y blog para un escritor, con panel para publicar posts (borrador/publicado), autenticación, permisos con RLS y subida de imágenes.",
-    tags: ["React", "TypeScript", "Tailwind", "Supabase", "Postgres", "RLS"],
-    href: "https://autor-portfolio.vercel.app/",
-    image: "/images/projects/guido-escritor",
   },
 ];

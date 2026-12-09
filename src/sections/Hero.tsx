@@ -23,7 +23,7 @@ export function Hero() {
             </p>
 
             <a
-              href={`mailto:${profile.email}?subject=${encodeURIComponent("Pasantía")}`}
+              href={`mailto:${profile.email}?subject=${encodeURIComponent("Propuesta de trabajo")}`}
               className="
                 mt-8 inline-flex items-center gap-2
                 rounded-full

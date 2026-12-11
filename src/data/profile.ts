@@ -37,7 +37,19 @@ export const profile = {
   ],
 };
 
-export const projects = [
+export type Project = {
+  title: string;
+  description: string;
+  tags: string[];
+  /** Link externo (sitio o repo). Sin link, la tarjeta no es clickeable. */
+  href?: string;
+  /** Ruta sin sufijo: se usan <image>-640.webp y <image>-1280.webp. */
+  image?: string;
+  /** Ruta sin extensión: <video>.webm, <video>.mp4 y <video>-poster.webp. */
+  video?: string;
+};
+
+export const projects: Project[] = [
   {
     title: "Ecko — Ticketera online",
     description:
@@ -53,5 +65,12 @@ export const projects = [
     tags: ["n8n", "Gemini", "Gmail API", "Google Sheets", "JavaScript"],
     href: "https://github.com/Furfaroignacio/n8n-buscador-pasantias",
     image: "/images/projects/buscador-n8n",
+  },
+  {
+    title: "Bot de atención para pymes por WhatsApp (n8n + IA)",
+    description:
+      "Asistente que atiende a los clientes de un negocio por WhatsApp: responde consultas de servicios y precios, revisa la disponibilidad y reserva turnos en Google Sheets, que funciona como base de datos y CRM. El núcleo del agente no depende del canal, así que se puede sumar otro (Instagram, web) sin rehacerlo. La demo usa un negocio ficticio, Estudio Lumen (peluquería).",
+    tags: ["n8n", "Gemini", "Agentes IA", "WhatsApp Cloud API", "Google Sheets"],
+    video: "/videos/bot-whatsapp",
   },
 ];

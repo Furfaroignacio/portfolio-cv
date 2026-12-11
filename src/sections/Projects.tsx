@@ -92,13 +92,13 @@ function ProjectCard({ p }: { p: Project }) {
     );
   }
 
+  const Wrapper = p.href ? "a" : "article";
+  const linkProps = p.href
+    ? { href: p.href, target: "_blank", rel: "noopener noreferrer" }
+    : {};
+
   return (
-    <a
-      href={p.href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={`${cardClass} ${linkCardClass}`}
-    >
+    <Wrapper {...linkProps} className={`${cardClass} ${p.href ? linkCardClass : ""}`}>
       {p.image && (
         <div className="mb-4 overflow-hidden rounded-xl border border-neutral-200 dark:border-white/10">
           <img
@@ -119,7 +119,7 @@ function ProjectCard({ p }: { p: Project }) {
       )}
 
       <ProjectBody p={p} />
-    </a>
+    </Wrapper>
   );
 }
 

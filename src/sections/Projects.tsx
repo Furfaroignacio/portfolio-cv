@@ -61,7 +61,7 @@ function ProjectBody({ p }: { p: Project }) {
 }
 
 function ProjectCard({ p }: { p: Project }) {
-  // Proyecto con video de demo: ocupa todo el ancho, video tipo celular al costado.
+  // Proyecto con video de demo: misma columna que el resto, video tipo celular al costado (en pantallas grandes).
   if (p.video) {
     const Wrapper = p.href ? "a" : "article";
     const linkProps = p.href
@@ -71,10 +71,10 @@ function ProjectCard({ p }: { p: Project }) {
     return (
       <Wrapper
         {...linkProps}
-        className={`${cardClass} ${p.href ? linkCardClass : ""} sm:col-span-2 sm:flex sm:items-center sm:gap-8`}
+        className={`${cardClass} ${p.href ? linkCardClass : ""} lg:flex lg:items-center lg:gap-6`}
       >
-        <figure className="mx-auto mb-6 w-full max-w-[240px] shrink-0 sm:mx-0 sm:mb-0">
-          <div className="overflow-hidden rounded-[1.75rem] border-4 border-neutral-900 bg-black shadow-sm dark:border-neutral-700">
+        <figure className="mx-auto mb-6 w-full max-w-[200px] shrink-0 lg:mx-0 lg:mb-0 lg:max-w-[170px]">
+          <div className="overflow-hidden rounded-[1.5rem] border-4 border-neutral-900 bg-black shadow-sm dark:border-neutral-700">
             <DemoVideo
               src={p.video}
               label={`Demo del proyecto ${p.title}: un cliente consulta servicios por WhatsApp, pide un turno y el bot lo reserva`}

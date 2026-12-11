@@ -73,4 +73,12 @@ export const projects: Project[] = [
     tags: ["n8n", "Gemini", "Agentes IA", "WhatsApp Cloud API", "Google Sheets"],
     video: "/videos/bot-whatsapp",
   },
+  {
+    title: "Lector de facturas con IA (n8n + Gemini)",
+    description:
+      "Automatización para estudios contables y pymes: las facturas que llegan en PDF por mail se leen con IA (incluso escaneadas) y se cargan solas en Google Sheets con proveedor, CUIT, letra, número, fechas, neto, IVA y total. Valida el CUIT y que los importes cierren, calcula el IVA crédito fiscal, no duplica y cada lunes envía un resumen con vencimientos y facturas a revisar.",
+    tags: ["n8n", "Gemini", "Gmail API", "Google Sheets", "JavaScript"],
+    href: "https://github.com/Furfaroignacio/lector-facturas-ia",
+    image: "/images/projects/lector-facturas",
+  },
 ];
